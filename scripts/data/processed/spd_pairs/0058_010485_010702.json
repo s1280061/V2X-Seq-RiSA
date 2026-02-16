@@ -1,0 +1,18 @@
+{
+  "pair_id": "0058_010485_010702",
+  "vehicle": {
+    "sequence": "0058",
+    "frame": "010485"
+  },
+  "infrastructure": {
+    "sequence": "0058",
+    "frame": "010702",
+    "image_path": "D:\\V2X-Seq-SPD-Example\\infrastructure-side\\image\\010702.jpg",
+    "label_path": "D:\\V2X-Seq-SPD-Example\\infrastructure-side\\label\\camera\\010702.json",
+    "lidar_path": "D:\\V2X-Seq-SPD-Example\\infrastructure-side\\velodyne\\010702.pcd"
+  },
+  "system_error_offset": {
+    "delta_x": -1.1,
+    "delta_y": -0.54
+  }
+}
